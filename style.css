@@ -1,4 +1,7 @@
-* {
+@import './stylesComponents/Navmenu.css';
+@import './stylesComponents/Hero.css';
+
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -18,157 +21,223 @@ li {
   list-style: none;
 }
 
-.header {
+.trustedCustomer {
+  background: #f6f5f1;
+}
+
+.trustedCustomerInner {
+  width: min(1600px, 100%);
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 6vw, 6rem);
+  text-align: center;
+}
+
+.trustedCustomerLabel {
+  color: #a86400;
+  font-family: "DM Sans", sans-serif;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.trustedCustomer h2 {
+  margin-top: .55rem;
+  color: #171717;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  letter-spacing: -.03em;
+}
+
+.customerLogos {
+  --logo-gap: clamp(.75rem, 2vw, 1.5rem);
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+.customerTrack {
+  display: flex;
+  width: max-content;
+  animation: customerLogoScroll 32s linear infinite;
+}
+
+.customerLogos:hover .customerTrack {
+  animation-play-state: paused;
+}
+
+.customerGroup {
+  display: flex;
+  flex: 0 0 auto;
+  gap: var(--logo-gap);
+  padding-right: var(--logo-gap);
+}
+
+.customerLogo {
+  flex: 0 0 clamp(160px, 20vw, 240px);
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  border: 1px solid rgba(23, 23, 23, .08);
+  border-radius: 8px;
+  background: #fff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.customerLogo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(23, 23, 23, .08);
+}
+
+.customerLogo img {
+  display: block;
   width: 100%;
-  padding: .2rem 0;
-  background: var(--primary);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.267);
+  max-width: 220px;
+  height: 76px;
+  object-fit: contain;
+}
 
-  position: sticky;
-  top: 0;
-
-  .navMenu {
-            width: 100%;
-            max-width: 1600px;
-            margin: auto;
-            padding: 0 1rem;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: relative;
-
-            .Mobile_Icon {
-            display: none;
-            border: 0;
-            background: transparent;
-            color: var(--secondary);
-            cursor: pointer;
-            font-size: 1.4rem;
-            padding: .5rem;
-            }
-
-            .Menu {
-            display: flex;
-            padding: 1rem;
-            gap: 1rem;
-
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-
-            li{
-                a{
-                    color: var(--secondary);
-                    font-weight: 500;
-                    display: block;
-                    padding: .5rem;
-                }
-            }
-            }
-
-            .quote-item {
-                display: flex;
-                align-items: center;
-                margin-left: 4rem;
-            }
-
-            .Getquote{
-                color: var(--primary);
-                font-weight: 500;
-            }
-
-            .Getquote::part(base) {
-                background: var(--secondary);
-                color: var(--accent);
-            }
-
-            .Getquote:hover::part(base) {
-                background: var(--secondary);
-                color: var(--accent);
-            }
-
-  }
-
-  .logo{
-    display: flex;
-    align-items: center;
-    gap: .5rem;
-
-    .logoIcon{
-        font-size: 1.3rem;
-    }
-    a{
-        font-size: 1.3rem;
-        color: var(--secondary);
-        line-height: 1rem;
-    }
+@keyframes customerLogoScroll {
+  to {
+    transform: translateX(-50%);
   }
 }
 
+.footer {
+  background: linear-gradient(135deg, #171717 0%, #242016 70%, #171717 100%);
+  color: var(--accent);
+  border-top: 5px solid orange;
+  font-family: "DM Sans", sans-serif;
+}
+
+.footerTop {
+  width: min(1600px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.8fr repeat(3, 1fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  padding: clamp(3.5rem, 7vw, 6rem) clamp(1.25rem, 6vw, 6rem);
+}
+
+.footerLogo {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: orange;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  font-weight: 800;
+}
+
+.footerLogo wa-icon {
+  font-size: 1.35rem;
+}
+
+.footerBrand p {
+  max-width: 390px;
+  margin-top: 1.25rem;
+  color: rgba(255, 255, 255, .62);
+  line-height: 1.75;
+}
+
+.footerColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .8rem;
+}
+
+.footerColumn h2 {
+  margin-bottom: .45rem;
+  color: white;
+  font-family: "Manrope", sans-serif;
+  font-size: .95rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.footerColumn a,
+.footerColumn span {
+  color: rgba(255, 255, 255, .62);
+  font-size: .92rem;
+  line-height: 1.5;
+  transition: color .2s ease, transform .2s ease;
+}
+
+.footerColumn a:hover {
+  color: orange;
+  transform: translateX(3px);
+}
+
+.footerContact a {
+  overflow-wrap: anywhere;
+}
+
+.footerBottom {
+  width: min(1600px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem clamp(1.25rem, 6vw, 6rem);
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  color: rgba(255, 255, 255, .45);
+  font-size: .82rem;
+}
+
+.footerSocial {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.footerSocial a {
+  color: rgba(255, 255, 255, .62);
+  transition: color .2s ease;
+}
+
+.footerSocial a:hover {
+  color: orange;
+}
+
 @media (max-width: 900px) {
-  .header .navMenu {
-    padding: .5rem 1rem;
+  .footerTop {
+    grid-template-columns: repeat(2, 1fr);
   }
 
-  .header .navMenu .Mobile_Icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+  .footerBrand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .customerLogo {
+    min-height: 96px;
+    padding: .9rem;
   }
 
-  .header .navMenu .Menu {
-    position: absolute;
-    z-index: 10;
-    top: 100%;
-    left: 0;
-    right: 0;
-    display: none;
+  .customerLogo img {
+    height: 56px;
+  }
+
+  .footerTop {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .footerBrand {
+    grid-column: auto;
+  }
+
+  .footerBottom {
+    align-items: flex-start;
     flex-direction: column;
-    align-items: stretch;
-    gap: .25rem;
-    padding: .75rem 1rem 1rem;
-    background: var(--primary);
-    box-shadow: 0 8px 14px rgba(0, 0, 0, .16);
-  }
-
-  .header .navMenu .Menu.is-open {
-    display: flex;
-  }
-
-  .header .navMenu .Menu li a {
-    padding: .75rem;
-  }
-
-  .header .navMenu .Menu li a:hover,
-  .header .navMenu .Menu li a:focus-visible {
-    background: rgba(255, 255, 255, .35);
-    border-radius: .35rem;
-  }
-
-  .header .navMenu .quote-item {
-    padding: .5rem .75rem 0;
-    margin-left: 0;
-  }
-
-  .header .navMenu .Getquote {
-    width: 100%;
-  }
-
-  .header .navMenu .Getquote::part(base) {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .header .logo a {
-    font-size: clamp(1rem, 4vw, 1.3rem);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
+  .customerTrack {
+    animation: none;
   }
+}
