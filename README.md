@@ -1,16 +1,22 @@
-<div align="center">
-  <h1>Amanda Construction House</h1>
-  <p><strong>Strong buildings. Lasting results.</strong></p>
-  <p>Thoughtful construction, dependable spaces, and quality built to last.</p>
-  <p><strong>Dar es Salaam, Tanzania</strong></p>
-  <p>
-    <a href="#site-theme">SITE THEME</a> &nbsp;|&nbsp;
-    <a href="#page-sections">PAGE SECTIONS</a> &nbsp;|&nbsp;
-    <a href="#project-files">PROJECT FILES</a> &nbsp;|&nbsp;
-    <a href="#preview-locally">PREVIEW</a>
-  </p>
-  <img src="./images/88d95e50ff2329b611887abfaff0ff4b.jpg" alt="Construction professionals at work" width="100%" />
-</div>
+<table width="100%" border="0" cellpadding="12">
+  <tr>
+    <td width="72%" valign="middle">
+      <p><strong>BUILT WITH PURPOSE | DAR ES SALAAM, TANZANIA</strong></p>
+      <h1>Amanda Construction House</h1>
+      <p><strong>Strong buildings. Lasting results.</strong></p>
+      <p>Thoughtful construction, dependable spaces, and quality built to last.</p>
+      <p>
+        <a href="#site-theme">Site theme</a> &nbsp;|&nbsp;
+        <a href="#page-sections">Page sections</a> &nbsp;|&nbsp;
+        <a href="#project-files">Project files</a> &nbsp;|&nbsp;
+        <a href="#preview-locally">Preview</a>
+      </p>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="./images/88d95e50ff2329b611887abfaff0ff4b.jpg" alt="Construction professionals at work" width="140" />
+    </td>
+  </tr>
+</table>
 
 ---
 
