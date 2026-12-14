@@ -1,7 +1,6 @@
 <table width="100%" border="0" cellpadding="12">
   <tr>
     <td width="72%" valign="middle">
-      <p><strong>BUILT WITH PURPOSE | DAR ES SALAAM, TANZANIA</strong></p>
       <h1>Amanda Construction House</h1>
       <p><strong>Strong buildings. Lasting results.</strong></p>
       <p>Thoughtful construction, dependable spaces, and quality built to last.</p>
