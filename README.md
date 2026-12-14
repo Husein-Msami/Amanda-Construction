@@ -1,4 +1,18 @@
-# Amanda Construction House
+<div align="center">
+  <h1>Amanda Construction House</h1>
+  <p><strong>Strong buildings. Lasting results.</strong></p>
+  <p>Thoughtful construction, dependable spaces, and quality built to last.</p>
+  <p><strong>Dar es Salaam, Tanzania</strong></p>
+  <p>
+    <a href="#site-theme">SITE THEME</a> &nbsp;|&nbsp;
+    <a href="#page-sections">PAGE SECTIONS</a> &nbsp;|&nbsp;
+    <a href="#project-files">PROJECT FILES</a> &nbsp;|&nbsp;
+    <a href="#preview-locally">PREVIEW</a>
+  </p>
+  <img src="./images/88d95e50ff2329b611887abfaff0ff4b.jpg" alt="Construction professionals at work" width="100%" />
+</div>
+
+---
 
 A responsive landing page for Amanda Construction House, a construction company based in Dar es Salaam, Tanzania.
 
